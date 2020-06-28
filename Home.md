@@ -34,6 +34,8 @@ make run
 
 **Release Tag: `os1`**
 
+[View Source Code](https://github.com/stephengrice/pkos/tree/5aa806bd6270f7dd7e4c3e3de80d41b1071ae613)
+
 ### [OS2: First Bootloader](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
 
 **Release Tag: `os2`**
