@@ -40,11 +40,13 @@ make run
 
 **Release Tag: `os2`**
 
-[View Source Code](https://github.com/stephengrice/pkos/tree/cb36c1a18cf13c8cb17a3c4cffd8911acda441a4) - [Diff from OS1](https://github.com/stephengrice/pkos/compare/os1...os2)
+[View Source Code](https://github.com/stephengrice/pkos/tree/cb36c1a18cf13c8cb17a3c4cffd8911acda441a4) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os1...os2)
 
 ### [OS3: Hone the Power of the BIOS!](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
 
 **Release Tag: `os3`**
+
+[View Source Code](https://github.com/stephengrice/pkos/tree/49f0dd3766e5eefefd621d0c789dcb8510a3536c) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os2...os3)
 
 ### [OS4: Deciphering BIOS Challenges](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
 
