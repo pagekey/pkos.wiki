@@ -38,37 +38,37 @@ make run
 
 ### OS2: First Bootloader
 
-**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
+**[YouTube Video](https://www.youtube.com/watch?v=1lAuJoPZ3Q0&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os2) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os1...os2)
 
 ### OS3: Hone the Power of the BIOS!
 
-**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
+**[YouTube Video](https://www.youtube.com/watch?v=W3DdyiO3Fy8&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os3) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os2...os3)
 
 ### OS4: Deciphering BIOS Challenges
 
-**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
+**[YouTube Video](https://www.youtube.com/watch?v=9dU7CyKkHew&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os4) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os3...os4)
 
 ### OS5: Going Over print_hex
 
-**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
+**[YouTube Video](https://www.youtube.com/watch?v=IvUl1ocS64g&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os5) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os4...os5)
 
 ### OS6: Reading the Disk
 
-**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
+**[YouTube Video](https://www.youtube.com/watch?v=mktENQzbm6k&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os6) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os5...os6)
 
 ### OS7: Making the Jump!
 
-**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
+**[YouTube Video](https://www.youtube.com/watch?v=IU9zXYdYV9I&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os7) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os6...os7)
 
