@@ -34,35 +34,42 @@ make run
 
 **Release Tag: `os1`**
 
-[View Source Code](https://github.com/stephengrice/pkos/tree/5aa806bd6270f7dd7e4c3e3de80d41b1071ae613)
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os1)
 
 ### [OS2: First Bootloader](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
 
 **Release Tag: `os2`**
 
-[View Source Code](https://github.com/stephengrice/pkos/tree/cb36c1a18cf13c8cb17a3c4cffd8911acda441a4) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os1...os2)
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os2) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os1...os2)
 
 ### [OS3: Hone the Power of the BIOS!](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
 
 **Release Tag: `os3`**
 
-[View Source Code](https://github.com/stephengrice/pkos/tree/49f0dd3766e5eefefd621d0c789dcb8510a3536c) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os2...os3)
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os3 - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os2...os3)
 
 ### [OS4: Deciphering BIOS Challenges](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
 
 **Release Tag: `os4`**
 
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os4) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os3...os4)
+
 ### [OS5: Going Over print_hex](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
 
 **Release Tag: `os5`**
+
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os5) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os4...os5)
 
 ### [OS6: Reading the Disk](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
 
 **Release Tag: `os6`**
 
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os6) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os5...os6)
+
 ### [OS7: Making the Jump!](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
 
 **Release Tag: `os7`**
+
 
 ## Resources
 
