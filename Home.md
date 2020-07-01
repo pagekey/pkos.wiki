@@ -30,60 +30,63 @@ make run
 
 ## Videos
 
-### [OS1: Installation](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
+### OS1: Installation
 
-**Release Tag: `os1`**
+**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os1)
 
-### [OS2: First Bootloader](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
+### OS2: First Bootloader
 
-**Release Tag: `os2`**
+**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os2) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os1...os2)
 
-### [OS3: Hone the Power of the BIOS!](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
+### OS3: Hone the Power of the BIOS!
 
-**Release Tag: `os3`**
+**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
-[View Release](https://github.com/stephengrice/pkos/releases/tag/os3 - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os2...os3)
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os3) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os2...os3)
 
-### [OS4: Deciphering BIOS Challenges](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
+### OS4: Deciphering BIOS Challenges
 
-**Release Tag: `os4`**
+**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os4) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os3...os4)
 
-### [OS5: Going Over print_hex](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
+### OS5: Going Over print_hex
 
-**Release Tag: `os5`**
+**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os5) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os4...os5)
 
-### [OS6: Reading the Disk](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
+### OS6: Reading the Disk
 
-**Release Tag: `os6`**
+**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os6) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os5...os6)
 
-### [OS7: Making the Jump!](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)
+### OS7: Making the Jump!
 
-**Release Tag: `os7`**
+**[YouTube Video](https://www.youtube.com/watch?v=NtZzb9ZJ5Fo&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os7) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os6...os7)
 
 ### OS8: C at Last
-**Release Tag: `os8`**
+
+**[YouTube Video](https://www.youtube.com/watch?v=5RWjI83C47k&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os8) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os7...os8)
 
 ### OS9: Multiboot
-**Release Tag: `os9`**
+
+**[YouTube Video](https://www.youtube.com/watch?v=UraQLWvn9Vg&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os9) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os8...os9)
 
 ### OS10: Real Hardware
-**Release Tag: `os10`**
+
+YouTube Video (in progress)
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os10) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os9...os10)
 
