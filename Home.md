@@ -70,6 +70,22 @@ make run
 
 **Release Tag: `os7`**
 
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os7) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os6...os7)
+
+### OS8: C at Last
+**Release Tag: `os8`**
+
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os8) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os7...os8)
+
+### OS9: Multiboot
+**Release Tag: `os9`**
+
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os9) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os8...os9)
+
+### OS10: Real Hardware
+**Release Tag: `os10`**
+
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os10) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os9...os10)
 
 ## Resources
 
