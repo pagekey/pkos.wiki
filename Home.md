@@ -86,9 +86,15 @@ make run
 
 ### OS10: Real Hardware
 
-YouTube Video (in progress)
+**[YouTube Video](https://www.youtube.com/watch?v=-V-eKSKwexs&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os10) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os9...os10)
+
+### OS11: Real Hardware
+
+**[YouTube Video](https://www.youtube.com/watch?v=ZsnKjqsFwwY&list=PL3Kz_hCNpKSTFCTJtP4-9mkYDVM7rAprW)**
+
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os11) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os10...os11)
 
 ## Resources
 
