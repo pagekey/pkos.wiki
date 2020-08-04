@@ -96,6 +96,12 @@ make run
 
 [View Release](https://github.com/stephengrice/pkos/releases/tag/os11) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os10...os11)
 
+### OS12: Basic Keyboard Driver (x86 Interrupts)
+
+**Video TBD**
+
+[View Release](https://github.com/stephengrice/pkos/releases/tag/os12) - [Diff from Previous](https://github.com/stephengrice/pkos/compare/os11...os12)
+
 ## Resources
 
 Aside from a ton of StackOverflow answers, the following were super helpful in pulling together the information for these lessons:
